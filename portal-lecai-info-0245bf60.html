@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乐彩 · 产品说明</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f9fafc;
+            color: #1a1f2b;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2.4rem 1.6rem 4rem;
+        }
+
+        /* 标题系统 */
+        .hero {
+            margin-bottom: 2.8rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px solid #e0e6ed;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 550;
+            letter-spacing: -0.01em;
+            color: #0b1622;
+            margin-bottom: 0.3rem;
+        }
+        .hero .subhead {
+            font-size: 1rem;
+            color: #5a6575;
+            font-weight: 420;
+            margin-top: 0.1rem;
+        }
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 520;
+            margin: 2.2rem 0 0.8rem;
+            color: #121926;
+            letter-spacing: -0.01em;
+        }
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 510;
+            margin: 1.6rem 0 0.4rem;
+            color: #1f2a3a;
+        }
+
+        /* 正文 */
+        p {
+            margin: 0.7rem 0 1.1rem;
+            font-size: 0.98rem;
+            color: #2b3342;
+        }
+        .summary-box {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.6rem 1.8rem;
+            margin: 1.2rem 0 1.8rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 10px rgba(0,0,0,0.02);
+            border: 1px solid #ecf0f5;
+        }
+        .summary-box p {
+            margin: 0.4rem 0;
+        }
+
+        /* 特点列表 —— 摒弃圆点，用简约卡片 */
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            margin: 1.2rem 0 1.8rem;
+        }
+        .feature-item {
+            background: #ffffff;
+            border-left: 3px solid #b3c2d4;
+            padding: 0.75rem 1.2rem;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+            transition: border-color 0.15s;
+        }
+        .feature-item strong {
+            font-weight: 560;
+            color: #0f1b2b;
+        }
+        .feature-item span {
+            color: #3d4a5c;
+            font-size: 0.96rem;
+        }
+
+        /* 使用场景 */
+        .usage-note {
+            background: #f2f5fa;
+            border-radius: 10px;
+            padding: 1.2rem 1.6rem;
+            margin: 1.4rem 0;
+            font-size: 0.95rem;
+            border: 1px solid #e2e9f2;
+        }
+
+        /* FAQ 摘要 */
+        .faq-mini {
+            margin: 2.4rem 0 1.2rem;
+            border-top: 1px solid #dce3ed;
+            padding-top: 1.6rem;
+        }
+        .faq-item {
+            margin-bottom: 1rem;
+        }
+        .faq-q {
+            font-weight: 520;
+            color: #0d1b30;
+            margin-bottom: 0.2rem;
+        }
+        .faq-a {
+            color: #31435b;
+            font-size: 0.93rem;
+            margin-left: 0.2rem;
+        }
+
+        /* 链接嵌入 */
+        a {
+            color: #1f5090;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.1s, color 0.1s;
+            font-weight: 470;
+        }
+        a:hover {
+            border-bottom-color: #1f5090;
+            color: #0a2d5a;
+        }
+        .link-callout {
+            display: inline-block;
+            margin: 0.2rem 0;
+        }
+
+        /* 响应式 */
+        @media (max-width: 480px) {
+            .container {
+                padding: 1.6rem 1rem 3rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .summary-box {
+                padding: 1.2rem 1.2rem;
+            }
+            .feature-item {
+                padding: 0.6rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>乐彩 · 产品说明</h1>
+        <div class="subhead">简短摘要 · 可信说明 · 适用场景</div>
+    </div>
+
+    <!-- 摘要 -->
+    <div class="summary-box">
+        <p><strong>乐彩</strong> 是一个面向信息整合与轻量交互的站点，提供经过筛选的实用工具与数据索引。平台保持克制更新，聚焦于稳定性与易用性，不追求功能堆砌，而是围绕核心需求做透。</p>
+        <p>以下内容从产品设计、特点、建议使用方式及访问说明四个角度展开，供新用户快速建立理解。</p>
+    </div>
+
+    <!-- 产品亮点 -->
+    <h2>核心特点</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <strong>简洁界面</strong> <span> · 信息层级清晰，减少视觉噪音，主要操作可在两步内完成。</span>
+        </div>
+        <div class="feature-item">
+            <strong>中立索引</strong> <span> · 收录的资源均经过基础验证，不包含主观推荐或排名，用户可自行判断。</span>
+        </div>
+        <div class="feature-item">
+            <strong>低维护负担</strong> <span> · 站点结构稳定，不依赖频繁更新，适合长期作为固定参考入口。</span>
+        </div>
+        <div class="feature-item">
+            <strong>轻量访问</strong> <span> · 无冗余脚本，页面加载速度优先，移动端与桌面体验一致。</span>
+        </div>
+    </div>
+
+    <!-- 使用建议 -->
+    <h2>使用建议</h2>
+    <p>将 <a href="https://portal-lecai.com">乐彩</a> 视为一个工具起点而非终点。适合在需要快速查阅固定信息、或进行重复性轻操作时使用。建议首次使用时花几分钟浏览各个模块，标记与自身需求匹配的功能。</p>
+    <div class="usage-note">
+        <strong>适用场景举例：</strong><br>
+        · 日常信息核对与简单查询<br>
+        · 作为浏览器固定标签页，减少搜索成本<br>
+        · 向不熟悉数字工具的用户提供统一操作入口<br>
+        · 团队内部作为轻量级参考中心
+    </div>
+    <p>若你发现某些功能尚未覆盖，可考虑结合其他专业工具协同使用——<a href="https://portal-lecai.com">乐彩</a> 本身不追求大而全，更在意每个模块的可靠性。</p>
+
+    <!-- FAQ 摘要 (可信说明) -->
+    <div class="faq-mini">
+        <h2>常见疑问 · 可信说明</h2>
+        <div class="faq-item">
+            <div class="faq-q">▸ 乐彩 是否收集个人数据？</div>
+            <div class="faq-a">站点不主动记录用户个人标识信息，仅保留基础的匿名访问日志用于维护稳定性。不嵌入第三方跟踪脚本。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">▸ 内容更新频率如何？</div>
+            <div class="faq-a">非固定周期。修正错误或新增必要索引时会更新，无强制推送。用户可通过定期回访获取最新状态。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">▸ 遇到链接失效或功能异常怎么办？</div>
+            <div class="faq-a">可尝试通过站内反馈渠道描述问题。由于维护资源有限，无法保证即时响应，但会尽力修复影响使用的关键问题。</div>
+        </div>
+        <div class="faq-item" style="border-bottom: none; margin-bottom: 0;">
+            <div class="faq-q">▸ 是否提供付费增值服务？</div>
+            <div class="faq-a">目前所有功能免费使用。未来若引入扩展服务，会以醒目方式说明，且不影响现有基础模块。</div>
+        </div>
+    </div>
+
+    <!-- 结尾 + 重复链接嵌入（自然） -->
+    <p style="margin-top: 2.2rem; color: #43536b; border-top: 1px solid #e0e6ed; padding-top: 1.4rem; font-size: 0.9rem;">
+        上述说明基于当前版本（2025-04）。建议将 <a href="https://portal-lecai.com">乐彩</a> 加入浏览器书签，以便后续查阅最新调整。如有额外疑问，可先参照页面内已有信息。
+    </p>
+</div>
+</body>
+</html>
